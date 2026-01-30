@@ -1,0 +1,9 @@
+{
+  "ConnectionStrings": {
+    "DefaultConnection": "Data Source=.;Initial Catalog=;Integrated Security=True;TrustServerCertificate=True"
+  },
+  "AppSettings": {
+    "NombreSistema": "CRM Coordinación Académica",
+    "Version": "1.0"
+  }
+}

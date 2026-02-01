@@ -1,7 +1,6 @@
 # CRM Gestión Académica - Área de Diseño Gráfico
 
-Este proyecto es un sistema de gestión académica y control de asistencia desarrollado para optimizar los procesos administrativos de la carrera de Diseño Gráfico del 
-**IESTP María Rosario Araoz Pinto**. 
+Este proyecto es un sistema de gestión académica y control de asistencia desarrollado para optimizar los procesos administrativos de la carrera de un instituto.
 
 Desarrollado como parte de mis Experiencias Formativas en Situaciones Reales de Trabajo (EFSRT), el sistema resuelve la necesidad de centralizar la 
 información de los estudiantes y automatizar el seguimiento mediante la base de datos.
